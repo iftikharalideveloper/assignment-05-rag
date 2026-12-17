@@ -1,0 +1,147 @@
+[
+  {
+    "id": "python_basics.md#0",
+    "source": "python_basics.md",
+    "text": "# Python Basics\n\nPython is a general-purpose, high-level programming language. It is commonly used for automation, web development, data analysis, artificial intelligence, scripting, and software development.\n\nPython code is designed to be readable. Its syntax uses indentation to define blocks of code instead of relying on braces. This makes consistent indentation important.\n\nPython is dynamically typed. A programmer does not normally need to declare a variable's type before assigning a value. The type is associated with the value at runtime.\n\nPython is an interpreted language in the usual development workflow. Developers can run Python programs through the Python interpreter without manually compiling source code in the same way as some compiled languages.\n\nA Python program can contain st"
+  },
+  {
+    "id": "python_basics.md#1",
+    "source": "python_basics.md",
+    "text": "ams through the Python interpreter without manually compiling source code in the same way as some compiled languages.\n\nA Python program can contain statements, expressions, functions, classes, and imports. A source file commonly uses the `.py` extension.\n\nExample:\n\n```python\nmessage = \"Hello, Python!\"\nprint(message)\n```\n\nIn this example, a string value is assigned to the variable `message`. The `print()` function displays that value.\n\nPython includes a large standard library that provides modules for common tasks such as file handling, dates, mathematics, JSON processing, and operating-system interaction.\n\nPython is suitable for small scripts as well as larger applications when code is organized into modules, packages, and reusable components.\n\n## Source\n\nOfficial Python 3.13 Tutorial:\nhtt"
+  },
+  {
+    "id": "python_basics.md#2",
+    "source": "python_basics.md",
+    "text": "as well as larger applications when code is organized into modules, packages, and reusable components.\n\n## Source\n\nOfficial Python 3.13 Tutorial:\nhttps://docs.python.org/3.13/tutorial/"
+  },
+  {
+    "id": "python_control_flow.md#0",
+    "source": "python_control_flow.md",
+    "text": "# Python Control Flow\n\nControl flow determines which statements execute and how many times they execute. Python provides conditional statements and loops to control program execution.\n\nAn `if` statement runs a block when its condition evaluates to true. The `elif` keyword checks another condition, while `else` handles the remaining case.\n\n```python\nscore = 75\n\nif score >= 80:\n    print(\"Excellent\")\nelif score >= 50:\n    print(\"Pass\")\nelse:\n    print(\"Fail\")\n```\n\nA `for` loop iterates over the items of an iterable, such as a list or string.\n\n```python\nlanguages = [\"Python\", \"JavaScript\", \"Java\"]\n\nfor language in languages:\n    print(language)\n```\n\nThe `range()` function generates a sequence of integers commonly used in loops. Its stop value is excluded.\n\n```python\nfor number in range(1, 5):"
+  },
+  {
+    "id": "python_control_flow.md#1",
+    "source": "python_control_flow.md",
+    "text": "```\n\nThe `range()` function generates a sequence of integers commonly used in loops. Its stop value is excluded.\n\n```python\nfor number in range(1, 5):\n    print(number)\n```\n\nA `while` loop repeats as long as its condition remains true. The loop body should normally update the condition so that the loop eventually stops.\n\nThe `break` statement exits the nearest enclosing loop. The `continue` statement skips the rest of the current iteration and proceeds to the next one.\n\nIndentation defines the body of conditional statements and loops. Statements at the same indentation level belong to the same block.\n\n## Source\n\nOfficial Python 3.13 Tutorial:\nhttps://docs.python.org/3.13/tutorial/controlflow.html"
+  },
+  {
+    "id": "python_data_structures.md#0",
+    "source": "python_data_structures.md",
+    "text": "# Python Data Structures\n\nData structures organize multiple values so that a program can store, access, and process information efficiently. Python provides built-in collection types including lists, tuples, sets, and dictionaries.\n\nA list is an ordered and mutable collection. Items can be added, removed, or updated.\n\n```python\nlanguages = [\"Python\", \"JavaScript\"]\nlanguages.append(\"Java\")\nprint(languages[0])\n```\n\nList indexing starts at zero. The first item is at index `0`, and negative indexes can access items from the end.\n\nA tuple is an ordered collection that cannot be modified after creation. Tuples are useful when a group of values should remain unchanged.\n\n```python\ncoordinates = (10, 20)\n```\n\nA set stores distinct elements. Duplicate values are removed, and sets support operations"
+  },
+  {
+    "id": "python_data_structures.md#1",
+    "source": "python_data_structures.md",
+    "text": "ld remain unchanged.\n\n```python\ncoordinates = (10, 20)\n```\n\nA set stores distinct elements. Duplicate values are removed, and sets support operations such as union, intersection, and difference.\n\n```python\nunique_numbers = {1, 2, 2, 3}\n```\n\nA dictionary stores key-value pairs. Keys are used to retrieve associated values.\n\n```python\nperson = {\n    \"name\": \"Ali\",\n    \"age\": 25\n}\n\nprint(person[\"name\"])\n```\n\nUse a list when order and modification are important. Use a tuple for a fixed collection, a set for uniqueness and membership operations, and a dictionary when values need to be accessed through meaningful keys.\n\nChoosing the right data structure makes code easier to understand and can improve performance.\n\n\n## Source\n\nOfficial Python 3.13 Tutorial:\nhttps://docs.python.org/3.13/tutorial/da"
+  },
+  {
+    "id": "python_data_structures.md#2",
+    "source": "python_data_structures.md",
+    "text": "ture makes code easier to understand and can improve performance.\n\n\n## Source\n\nOfficial Python 3.13 Tutorial:\nhttps://docs.python.org/3.13/tutorial/datastructures.html"
+  },
+  {
+    "id": "python_exceptions.md#0",
+    "source": "python_exceptions.md",
+    "text": "# Python Errors and Exception Handling\n\nErrors can occur while writing or running a Python program. A syntax error means the source code does not follow Python's grammar. An exception occurs during program execution when an operation cannot be completed normally.\n\nExamples of common exceptions include:\n\n- `ValueError`: an operation receives a value of an inappropriate kind.\n- `TypeError`: an operation or function receives an object of an unsuitable type.\n- `NameError`: a name cannot be found.\n- `FileNotFoundError`: a requested file does not exist.\n- `ZeroDivisionError`: a number is divided by zero.\n- `KeyError`: a dictionary key is not present.\n\nPython uses `try` and `except` blocks to handle exceptions.\n\n```python\ntry:\n    number = int(\"abc\")\nexcept ValueError:\n    print(\"Please provide a"
+  },
+  {
+    "id": "python_exceptions.md#1",
+    "source": "python_exceptions.md",
+    "text": "t.\n\nPython uses `try` and `except` blocks to handle exceptions.\n\n```python\ntry:\n    number = int(\"abc\")\nexcept ValueError:\n    print(\"Please provide a valid integer.\")\n```\n\nThe code inside `try` is executed first. If a matching exception occurs, Python transfers control to the corresponding `except` block.\n\nAn `else` block can run when no exception occurs. A `finally` block runs whether an exception occurred or not, making it useful for cleanup operations.\n\nPrograms can raise exceptions deliberately using the `raise` statement when an input or operation violates a requirement.\n\nException handling should be specific. Catching every possible exception without a clear reason can hide programming defects and make debugging difficult.\n\nGood error handling explains what went wrong and, when poss"
+  },
+  {
+    "id": "python_exceptions.md#2",
+    "source": "python_exceptions.md",
+    "text": "ception without a clear reason can hide programming defects and make debugging difficult.\n\nGood error handling explains what went wrong and, when possible, provides a safe way to recover.\n\n## Source\n\nOfficial Python 3.13 Tutorial:\nhttps://docs.python.org/3.13/tutorial/errors.html"
+  },
+  {
+    "id": "python_file_handling.md#0",
+    "source": "python_file_handling.md",
+    "text": "# Python File Handling and JSON\n\nFile handling allows a Python program to read information from files and write information to persistent storage.\n\nThe built-in `open()` function opens a file and returns a file object. Common modes include:\n\n- `r`: read an existing file.\n- `w`: write to a file, replacing existing content.\n- `a`: append content to a file.\n- `b`: binary mode.\n- `t`: text mode, which is the default.\n\nThe `with` statement is recommended for working with files because it ensures that the file is properly closed when the block finishes.\n\n```python\nwith open(\"notes.txt\", \"w\", encoding=\"utf-8\") as file:\n    file.write(\"Learning Python\")\n```\n\nA file can be read using methods such as `read()`, `readline()`, and `readlines()`.\n\nPython's standard library includes the `json` module for"
+  },
+  {
+    "id": "python_file_handling.md#1",
+    "source": "python_file_handling.md",
+    "text": "n\")\n```\n\nA file can be read using methods such as `read()`, `readline()`, and `readlines()`.\n\nPython's standard library includes the `json` module for working with JSON data. JSON is a common text format for exchanging structured information between applications.\n\n```python\nimport json\n\nperson = {\n    \"name\": \"Ali\",\n    \"age\": 25\n}\n\nwith open(\"person.json\", \"w\", encoding=\"utf-8\") as file:\n    json.dump(person, file, indent=2)\n```\n\nThe `json.dump()` function writes a Python object to a file in JSON format. The `json.load()` function reads JSON from a file and converts it into corresponding Python objects.\n\nUse UTF-8 encoding for predictable text handling. Handle file-related errors because a requested file may not exist or the program may not have permission to access it.\n\n## Source\n\nOffici"
+  },
+  {
+    "id": "python_file_handling.md#2",
+    "source": "python_file_handling.md",
+    "text": "xt handling. Handle file-related errors because a requested file may not exist or the program may not have permission to access it.\n\n## Source\n\nOfficial Python 3.13 Tutorial:\nhttps://docs.python.org/3.13/tutorial/inputoutput.html#reading-and-writing-files"
+  },
+  {
+    "id": "python_functions.md#0",
+    "source": "python_functions.md",
+    "text": "# Python Functions\n\nA function is a reusable block of code that performs a particular task. Functions help organize programs, reduce repeated code, and separate responsibilities.\n\nThe `def` keyword defines a function. A function can receive input through parameters and send a result back through the `return` statement.\n\n```python\ndef add(first_number, second_number):\n    result = first_number + second_number\n    return result\n\ntotal = add(8, 2)\nprint(total)\n```\n\nIn this example, `first_number` and `second_number` are parameters. The values `8` and `2` are arguments supplied when the function is called. The returned result is assigned to `total`.\n\nA function may have default parameter values:\n\n```python\ndef greet(name=\"Guest\"):\n    return f\"Hello, {name}\"\n```\n\nIf the caller does not provide"
+  },
+  {
+    "id": "python_functions.md#1",
+    "source": "python_functions.md",
+    "text": "l`.\n\nA function may have default parameter values:\n\n```python\ndef greet(name=\"Guest\"):\n    return f\"Hello, {name}\"\n```\n\nIf the caller does not provide an argument for `name`, the default value is used.\n\nPython supports positional and keyword arguments. Keyword arguments identify parameters by name, which can make function calls easier to understand.\n\nIf a function reaches its end without executing a `return` statement, it returns `None` automatically. `None` represents the absence of a value.\n\nA docstring is a string placed at the beginning of a function body to describe its purpose. Good function design uses clear names, focused responsibilities, and meaningful return values.\n\n## Source\n\nOfficial Python 3.13 Tutorial:\nhttps://docs.python.org/3.13/tutorial/controlflow.html#defining-functio"
+  },
+  {
+    "id": "python_functions.md#2",
+    "source": "python_functions.md",
+    "text": "ties, and meaningful return values.\n\n## Source\n\nOfficial Python 3.13 Tutorial:\nhttps://docs.python.org/3.13/tutorial/controlflow.html#defining-functions"
+  },
+  {
+    "id": "python_modules_packages.md#0",
+    "source": "python_modules_packages.md",
+    "text": "# Python Modules and Packages\n\nA module is a Python file containing definitions and statements. Modules allow developers to organize code into separate files and reuse functionality across programs.\n\nA module can define functions, classes, and variables. Another Python file can access these definitions through an `import` statement.\n\nExample:\n\n```python\nimport math\n\nresult = math.sqrt(25)\nprint(result)\n```\n\nThe `math` module is part of Python's standard library. It provides mathematical functions and constants.\n\nA program can import a specific name from a module:\n\n```python\nfrom math import pi\n\nprint(pi)\n```\n\nAn alias gives an imported module or name a shorter local name:\n\n```python\nimport math as m\n\nprint(m.sqrt(16))\n```\n\nA package organizes related modules into a directory structure. Pac"
+  },
+  {
+    "id": "python_modules_packages.md#1",
+    "source": "python_modules_packages.md",
+    "text": "or name a shorter local name:\n\n```python\nimport math as m\n\nprint(m.sqrt(16))\n```\n\nA package organizes related modules into a directory structure. Packages help developers divide larger applications into logical components.\n\nFor example:\n\n```text\nmy_project/\n    main.py\n    utilities/\n        __init__.py\n        calculations.py\n        formatting.py\n```\n\nThe modules inside a package can be imported using package paths, such as `from utilities import calculations`.\n\nPython searches for modules using its module search path. A module must be available in an appropriate location for an import to succeed.\n\nThe `if __name__ == \"__main__\":` pattern allows a Python file to behave differently when executed directly compared with when it is imported by another module.\n\n## Source\n\nOfficial Python 3.1"
+  },
+  {
+    "id": "python_modules_packages.md#2",
+    "source": "python_modules_packages.md",
+    "text": "allows a Python file to behave differently when executed directly compared with when it is imported by another module.\n\n## Source\n\nOfficial Python 3.13 Tutorial:\nhttps://docs.python.org/3.13/tutorial/modules.html"
+  },
+  {
+    "id": "python_oop.md#0",
+    "source": "python_oop.md",
+    "text": "# Python Object-Oriented Programming\n\nObject-oriented programming (OOP) is a way to organize software around objects. An object combines data and behavior. In Python, a class defines the structure and behavior that its instances can have.\n\nA class is created using the `class` keyword. The `__init__` method is commonly used to initialize instance attributes when a new object is created.\n\n```python\nclass Student:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\n    def introduce(self):\n        return f\"My name is {self.name}\"\n\nstudent = Student(\"Ali\", 22)\nprint(student.introduce())\n```\n\nHere, `Student` is the class and `student` is an instance. The `self` parameter refers to the current instance and allows methods to access its attributes.\n\nAn instance attr"
+  },
+  {
+    "id": "python_oop.md#1",
+    "source": "python_oop.md",
+    "text": "class and `student` is an instance. The `self` parameter refers to the current instance and allows methods to access its attributes.\n\nAn instance attribute belongs to an individual object. A class attribute is defined on the class and can be shared through the class or its instances.\n\nInheritance allows a new class to reuse and extend behavior from an existing class.\n\n```python\nclass Developer(Student):\n    def write_code(self):\n        return \"Writing software\"\n```\n\nThe `Developer` class inherits from `Student` and adds its own method.\n\nOOP can help model entities and separate responsibilities in larger programs. Classes should represent meaningful concepts rather than being introduced unnecessarily for every small task.\n\n## Source\n\nOfficial Python 3.13 Tutorial:\nhttps://docs.python.org/3"
+  },
+  {
+    "id": "python_oop.md#2",
+    "source": "python_oop.md",
+    "text": "ningful concepts rather than being introduced unnecessarily for every small task.\n\n## Source\n\nOfficial Python 3.13 Tutorial:\nhttps://docs.python.org/3.13/tutorial/classes.html"
+  },
+  {
+    "id": "python_variables_types.md#0",
+    "source": "python_variables_types.md",
+    "text": "# Python Variables and Data Types\n\nA variable is a name that refers to an object in a Python program. Assignment creates or updates a name binding. Python programmers do not normally declare a variable's type in advance.\n\nExample:\n\n```python\nname = \"Ali\"\nage = 25\nheight = 5.8\nis_learning = True\n```\n\nPython determines the type from the assigned object. The examples represent a string, integer, floating-point number, and Boolean value.\n\nCommon built-in data types include:\n\n- `int`: whole numbers such as `10` or `-5`.\n- `float`: numbers with a fractional component such as `3.14`.\n- `str`: text represented by characters.\n- `bool`: either `True` or `False`.\n- `list`: an ordered, mutable collection.\n- `tuple`: an ordered, immutable collection.\n- `dict`: a mapping of keys to values.\n- `set`: a co"
+  },
+  {
+    "id": "python_variables_types.md#1",
+    "source": "python_variables_types.md",
+    "text": "r `False`.\n- `list`: an ordered, mutable collection.\n- `tuple`: an ordered, immutable collection.\n- `dict`: a mapping of keys to values.\n- `set`: a collection of distinct elements.\n\nThe `type()` function can inspect the type of an object.\n\n```python\nscore = 95\nprint(type(score))\n```\n\nPython is dynamically typed, but it is also strongly typed. Operations between incompatible types may raise errors instead of silently converting every value.\n\nFor example, converting text input to an integer may require `int()`:\n\n```python\nage_text = \"25\"\nage_number = int(age_text)\n```\n\nThe `input()` function returns text, even when the user enters digits. Convert the returned string when numerical operations are required.\n\n## Source\n\nOfficial Python 3.13 Tutorial:\nhttps://docs.python.org/3.13/tutorial/introd"
+  },
+  {
+    "id": "python_variables_types.md#2",
+    "source": "python_variables_types.md",
+    "text": "rt the returned string when numerical operations are required.\n\n## Source\n\nOfficial Python 3.13 Tutorial:\nhttps://docs.python.org/3.13/tutorial/introduction.html"
+  },
+  {
+    "id": "python_virtual_environments.md#0",
+    "source": "python_virtual_environments.md",
+    "text": "# Python Virtual Environments and Package Management\n\nA Python project may depend on external packages. Different projects can require different versions of the same package. Installing every dependency into one shared Python environment can cause version conflicts.\n\nA virtual environment provides an isolated Python environment for a particular project. Packages installed inside that environment are separated from packages in other environments.\n\nPython includes the `venv` module for creating virtual environments.\n\nOn Windows, a virtual environment can be created with:\n\n```powershell\npython -m venv .venv\n```\n\nIt can be activated in PowerShell with:\n\n```powershell\n.venv\\Scripts\\Activate.ps1\n```\n\nAfter activation, package installation commands normally target that environment.\n\nThe `pip` too"
+  },
+  {
+    "id": "python_virtual_environments.md#1",
+    "source": "python_virtual_environments.md",
+    "text": "with:\n\n```powershell\n.venv\\Scripts\\Activate.ps1\n```\n\nAfter activation, package installation commands normally target that environment.\n\nThe `pip` tool installs and manages Python packages from package indexes.\n\n```powershell\npython -m pip install requests\n```\n\nA project can record its dependencies so that another developer can install the packages needed to run it.\n\nFor example, a requirements file can be installed using:\n\n```powershell\npython -m pip install -r requirements.txt\n```\n\nVirtual environments should generally not be committed to Git because they contain machine-specific files and installed packages. Instead, commit project configuration and dependency information.\n\nA reproducible setup documents the Python version, required packages, and commands needed to create the environmen"
+  },
+  {
+    "id": "python_virtual_environments.md#2",
+    "source": "python_virtual_environments.md",
+    "text": "ration and dependency information.\n\nA reproducible setup documents the Python version, required packages, and commands needed to create the environment.\n\nVirtual environments improve project isolation and reduce dependency conflicts, especially when a developer works on multiple Python applications.\n\n## Source\n\nOfficial Python 3.13 Tutorial:\nhttps://docs.python.org/3.13/tutorial/venv.html"
+  }
+]

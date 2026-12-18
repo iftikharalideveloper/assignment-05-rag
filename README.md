@@ -4,6 +4,14 @@ A Retrieval-Augmented Generation (RAG) system that answers questions using a col
 
 The system retrieves relevant document chunks using semantic similarity, sends only the retrieved context to Google's Gemini model, and returns structured answers with source citations. If the available documents do not contain enough information, the system responds with **"I don't know."**
 
+## Author & Contact
+
+- **Name:** Iftikhar Ali
+- **Email:** [iftikharali.developer@gmail.com]
+- **GitHub Profile:** [https://github.com/iftikharalideveloper]
+- **Project Repository:** [https://github.com/iftikharalideveloper/assignment-05-rag.git]
+- **Project Demo Video:** []
+
 ## Features
 
 - Loads Markdown, text, and PDF documents.
@@ -26,7 +34,7 @@ The project follows two main stages.
 `Documents → Loading → Chunking → Embeddings → Local Storage`
 
 - Documents are loaded from the `docs/` directory.
-- Text is divided into chunks.
+- Text is divided into smaller chunks.
 - Each chunk is converted into a numerical embedding.
 - Embeddings and their corresponding metadata are saved locally.
 
@@ -42,16 +50,16 @@ The project follows two main stages.
 
 ## Technology Stack
 
-- Python 3.13
-- uv — Python package and project management
-- Sentence Transformers — semantic embeddings
-- all-MiniLM-L6-v2 — embedding model
-- NumPy — vector operations and cosine similarity
-- Google Gen AI SDK — Gemini API integration
-- Pydantic — structured response validation
-- python-dotenv — environment variable loading
-- pytest — automated testing
-- pypdf — PDF document loading
+- **Python 3.13** — Core programming language
+- **uv** — Python package and project management
+- **Sentence Transformers** — Semantic embeddings
+- **all-MiniLM-L6-v2** — Embedding model
+- **NumPy** — Vector operations and similarity calculations
+- **Google Gen AI SDK** — Gemini API integration
+- **Pydantic** — Structured response validation
+- **python-dotenv** — Environment variable loading
+- **pytest** — Automated testing
+- **pypdf** — PDF document loading
 
 ## Project Structure
 
@@ -79,7 +87,6 @@ Assignment-05-RAG/
 │   ├── test_citations.py
 │   └── test_retrieval.py
 │
-├── .env
 ├── .env.example
 ├── .gitignore
 ├── .python-version
@@ -104,20 +111,22 @@ Assignment-05-RAG/
 
 ## Installation
 
-Clone the repository:
+### 1. Clone the repository
 
 ```bash
 git clone YOUR_REPOSITORY_URL
 cd Assignment-05-RAG
 ```
 
-Install project dependencies:
+### 2. Install dependencies
 
 ```bash
 uv sync
 ```
 
-Create a `.env` file in the project root:
+### 3. Configure environment variables
+
+Create a `.env` file in the project root.
 
 ```env
 GEMINI_API_KEY=your_gemini_api_key_here
@@ -125,17 +134,17 @@ GEMINI_API_KEY=your_gemini_api_key_here
 
 Replace the placeholder with your own Gemini API key.
 
-Never commit your actual `.env` file or expose your API key.
+**Security:** Never commit your actual `.env` file or expose your API key.
 
 ## Build the Local Index
 
-Generate document chunks and metadata:
+### 1. Generate document chunks and metadata
 
 ```bash
 uv run python test_chunking.py
 ```
 
-Generate and save embeddings:
+### 2. Generate and save embeddings
 
 ```bash
 uv run python indexing.py
@@ -143,28 +152,28 @@ uv run python indexing.py
 
 These commands create:
 
-- `index/records.json` — chunk text and source metadata.
-- `index/vectors.npy` — corresponding embedding vectors.
+- `index/records.json` — Chunk text and source metadata.
+- `index/vectors.npy` — Corresponding embedding vectors.
 
 The indexing process must be completed before running the query system.
 
 ## Ask Questions
 
-Run:
+Run the application:
 
 ```bash
-uv run python ask.py "What is Python?"
+uv run ask.py "What is Python?"
 ```
 
 Another example:
 
 ```bash
-uv run python ask.py "What is a Python function?"
+uv run ask.py "What is a Python function?"
 ```
 
 The system returns JSON containing an answer and its citations.
 
-Example response:
+### Example Supported Response
 
 ```json
 {
@@ -178,7 +187,9 @@ Example response:
 }
 ```
 
-For unsupported questions, the expected response is:
+### Example Unsupported Response
+
+If the requested information is not available in the knowledge base, the system returns:
 
 ```json
 {
@@ -191,9 +202,11 @@ For unsupported questions, the expected response is:
 
 The project uses the following initial chunking configuration:
 
-- Chunk size: 800 characters
-- Chunk overlap: 150 characters
-- Chunk step: 650 characters
+| Setting | Value |
+|---|---:|
+| Chunk size | 800 characters |
+| Chunk overlap | 150 characters |
+| Chunk step | 650 characters |
 
 ### Why 800 characters?
 
@@ -234,14 +247,14 @@ The knowledge base contains ten Markdown documents based on the official Python 
 9. Object-Oriented Programming
 10. Virtual Environments
 
-Official documentation: https://docs.python.org/3.13/
+**Official Documentation:** https://docs.python.org/3.13/
 
 ## Structured Output and Citations
 
 The Gemini response follows a Pydantic schema containing:
 
-- `answer`: the generated answer.
-- `citations`: a list of source filenames and chunk IDs.
+- `answer` — The generated answer.
+- `citations` — A list of source filenames and chunk IDs.
 
 Citation validation checks that each cited chunk was actually retrieved and that its source filename matches.
 
@@ -255,7 +268,7 @@ Run the complete automated test suite:
 uv run python -m pytest -v
 ```
 
-Current automated test coverage:
+The current test suite contains **13 automated tests**, covering:
 
 - Chunking validation
 - Invalid chunk parameters
@@ -268,8 +281,6 @@ Current automated test coverage:
 - Similarity sorting
 - Empty query rejection
 - Invalid `top_k` rejection
-
-The current test suite contains 13 tests.
 
 ## Example Questions
 

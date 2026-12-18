@@ -10,7 +10,7 @@ The system retrieves relevant document chunks using semantic similarity, sends o
 - **Email:** [iftikharali.developer@gmail.com]
 - **GitHub Profile:** [https://github.com/iftikharalideveloper]
 - **Project Repository:** [https://github.com/iftikharalideveloper/assignment-05-rag.git]
-- **Project Demo Video:** []
+- **Project Demo Video:** [https://drive.google.com/file/d/1zpipwdsggF6a7WXhc3jTHsplIOdEQUE_/view?usp=sharing]
 
 ## Features
 
